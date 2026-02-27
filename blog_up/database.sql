@@ -1,0 +1,5 @@
+-- =============================================
+-- BASE DE DONNÉES : Blog Université de Parakou
+-- NE PAS UTILISER CE FICHIER - Utiliser install.php
+-- =============================================
+-- Voir install.php pour l'installation automatique
